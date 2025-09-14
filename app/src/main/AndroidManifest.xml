@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/mylogo"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/mylogo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyFitness"
+        tools:targetApi="31">
+        <activity
+            android:name=".Detail.lag.Lag8Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.lag.Lag7Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.lag.Lag6Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.lag.Lag5Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.lag.Lag4Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.lag.Lag3Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.lag.Lag2Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.lag.Lag1Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.LagActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.abs.Abs15Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.abs.Abs14Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.abs.Abs13Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.abs.Abs12Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.abs.Abs11Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.abs.Abs10Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.abs.Abs9Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.abs.Abs8Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.abs.Abs7Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.abs.Abs6Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.abs.Abs5Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.abs.Abs4Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.abs.Abs3Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.abs.Abs2Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.abs.Abs1Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.ABSActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.forearm.Fore6Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.forearm.Fore5Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.forearm.Fore4Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.forearm.Fore3Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.forearm.Fore2Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.forearm.Fore1Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.ForearmActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.biceps.Bicep11Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.biceps.Bicep10Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.biceps.Bicep9Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.biceps.Bicep8Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.biceps.Bicep7Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.biceps.Bicep6Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.biceps.Bicep5Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.biceps.Bicep4Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.biceps.Bicep3Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.biceps.Bicep2Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.biceps.Bicep1Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Detail.BicepActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityHome"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

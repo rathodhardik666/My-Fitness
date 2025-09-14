@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/black"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Detail.forearm.Fore6Activity">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            >
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:background="@color/black"
+                >
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:id="@+id/btnforback6"
+                    android:layout_width="40dp"
+                    android:layout_height="38dp"
+                    android:layout_marginBottom="40dp"
+                    android:background="@drawable/backarrow" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/txf1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/lb_dumbbell_curl"
+                    android:textColor="@color/white"
+                    android:textSize="26sp"
+                    android:fontFamily="@font/alsamiqsansregular"
+                    android:layout_marginStart="50dp"
+                    />
+            </LinearLayout>
+
+
+            <pl.droidsonroids.gif.GifImageView
+                android:layout_width="400dp"
+                android:layout_height="250dp"
+                android:layout_gravity="center"
+                android:src="@drawable/forf" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                >
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="10dp"
+                    >
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/Cardviewfor"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:cardBackgroundColor="@color/white"
+                        app:cardCornerRadius="10dp"
+                        >
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            >
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="vertical"
+                                >
+
+                                <androidx.appcompat.widget.AppCompatTextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/lb_primary"
+                                    android:layout_marginStart="80dp"
+                                    android:textSize="18sp"
+                                    android:textStyle="bold"
+                                    />
+
+                                <androidx.appcompat.widget.AppCompatTextView
+                                    android:id="@+id/txf2"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/lb_flexor_digitorum_superficialis"
+                                    android:textSize="16sp"
+
+                                    />
+
+                                <androidx.appcompat.widget.AppCompatImageView
+                                    android:id="@+id/imgg1"
+                                    android:layout_width="190dp"
+                                    android:layout_height="150dp"
+                                    android:layout_marginStart="9dp"
+                                    android:layout_marginTop="9dp"
+                                    android:layout_marginEnd="9dp"
+                                    android:layout_marginBottom="9dp"
+                                    android:background="@drawable/for1" />
+
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="vertical"
+                                android:layout_marginStart="20dp"
+                                >
+
+                                <androidx.appcompat.widget.AppCompatTextView
+                                    android:id="@+id/txf3"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/lb_secondary"
+                                    android:layout_marginStart="80dp"
+                                    android:textSize="18sp"
+                                    android:textStyle="bold"
+                                    />
+
+                                <androidx.appcompat.widget.AppCompatTextView
+                                    android:id="@+id/txf4"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/lb_flexor_digitorum_profunfus"
+                                    android:textSize="16sp"
+                                    android:layout_marginStart="20dp"
+                                    />
+
+                                <androidx.appcompat.widget.AppCompatImageView
+                                    android:id="@+id/imgf3"
+                                    android:layout_width="210dp"
+                                    android:layout_height="150dp"
+                                    android:layout_marginStart="28dp"
+                                    android:layout_marginTop="9dp"
+                                    android:layout_marginEnd="9dp"
+                                    android:layout_marginBottom="9dp"
+                                    android:background="@drawable/for2" />
+
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="vertical"
+                                >
+
+                                <androidx.appcompat.widget.AppCompatTextView
+                                    android:id="@+id/txf5"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/lb_secondary"
+                                    android:layout_marginStart="50dp"
+                                    android:textSize="18sp"
+                                    android:textStyle="bold"
+                                    />
+
+                                <androidx.appcompat.widget.AppCompatTextView
+                                    android:id="@+id/txf6"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/lb_extensor_digitorum"
+                                    android:textSize="16sp"
+                                    android:layout_marginStart="25dp"
+                                    />
+
+                                <androidx.appcompat.widget.AppCompatImageView
+                                    android:id="@+id/imgf4"
+                                    android:layout_width="150dp"
+                                    android:layout_height="150dp"
+                                    android:layout_marginStart="28dp"
+                                    android:layout_marginTop="9dp"
+                                    android:layout_marginEnd="9dp"
+                                    android:layout_marginBottom="9dp"
+                                    android:background="@drawable/for3" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardbar2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                app:cardBackgroundColor="@color/white"
+                app:cardElevation="8dp"
+                app:cardCornerRadius="12dp"
+                >
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="6dp"
+                    >
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tb5"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/lb_dumbbell_curl"
+                        android:textColor="@color/black"
+                        android:fontFamily="@font/forumregular"
+                        android:textSize="16sp"
+                        android:padding="6dp"
+                        />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tb6"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/lb_body_part_forearm"
+                        android:textColor="@color/black"
+                        android:fontFamily="@font/forumregular"
+                        android:textSize="16sp"
+                        android:padding="6dp"
+                        />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tb7"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/lb_description"
+                        android:textColor="@color/black"
+                        android:fontFamily="@font/forumregular"
+                        android:textSize="18sp"
+                        android:padding="6dp"
+                        />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tb8"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/forumregular"
+                        android:padding="6dp"
+                        android:text="@string/lb__1_assume_the_starting_position_for_the_standing_dumbbell_curl_by_grasping_a_pair_of_dumbbells_and_standing_straight_up_feet_together_and_dumbbells_by_your_side_the_dumbbells_should_not_be_touching_your_body"
+                        android:textColor="@color/black"
+                        android:textSize="18sp" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tb9"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/forumregular"
+                        android:padding="6dp"
+                        android:text="@string/lb__2_your_palms_should_facing_upwards"
+                        android:textColor="@color/black"
+                        android:textSize="18sp" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tb10"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/forumregular"
+                        android:padding="6dp"
+                        android:text="@string/lb__3_take_up_the_slack_by_bending_the_elbows_slightly_tension_should_be_on_the_biceps"
+                        android:textColor="@color/black"
+                        android:textSize="18sp" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tb11"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/forumregular"
+                        android:padding="6dp"
+                        android:text="@string/lb__4_slowly_curl_the_dumbbells_up_as_far_as_possible"
+                        android:textColor="@color/black"
+                        android:textSize="18sp" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tb19"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/forumregular"
+                        android:padding="6dp"
+                        android:text="@string/lb__5_squeeze_the_biceps_hard_and_then_slowly_lower_the_dumbbells_back_down_to_the_starting_position"
+                        android:textColor="@color/black"
+                        android:textSize="18sp" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tb20"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/forumregular"
+                        android:padding="6dp"
+                        android:text="@string/lb__6_repeat_for_desired_reps"
+                        android:textColor="@color/black"
+                        android:textSize="18sp" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardbar3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="8dp"
+                app:cardBackgroundColor="@color/white"
+                android:layout_marginTop="20dp"
+                >
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="8dp"
+                    >
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tb12"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/lb_notes"
+                        android:textSize="18sp"
+                        android:textColor="@color/black"
+                        />
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tb13"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/tb12"
+                        android:text="@string/lb_sets_and_reps"
+                        android:textSize="18sp"
+                        android:textColor="@color/black"
+                        android:layout_marginTop="10dp"
+                        />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tb14"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/lb__12_10_8_6"
+                        android:layout_toEndOf="@id/tb13"
+                        android:layout_below="@id/tb12"
+                        android:layout_marginStart="10dp"
+                        android:textSize="18sp"
+                        android:textColor="@color/black"
+                        android:layout_marginTop="10dp"
+                        />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tb15"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/tb13"
+                        android:text="@string/lb_weigth"
+                        android:textSize="18sp"
+                        android:textColor="@color/black"
+                        android:layout_marginTop="10dp"
+                        />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tb16"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/lb__5kg_lbs"
+                        android:layout_toEndOf="@id/tb13"
+                        android:layout_below="@id/tb14"
+                        android:layout_marginStart="10dp"
+                        android:textSize="18sp"
+                        android:textColor="@color/black"
+                        android:layout_marginTop="10dp"
+                        />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tb17"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/tb15"
+                        android:text="@string/lb_comment"
+                        android:textSize="18sp"
+                        android:textColor="@color/black"
+                        android:layout_marginTop="10dp"
+                        />
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tb18"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/lb_remarks"
+                        android:layout_toEndOf="@id/tb13"
+                        android:layout_below="@id/tb16"
+                        android:layout_marginStart="10dp"
+                        android:textSize="18sp"
+                        android:textColor="@color/black"
+                        android:layout_marginTop="10dp"
+                        />
+
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

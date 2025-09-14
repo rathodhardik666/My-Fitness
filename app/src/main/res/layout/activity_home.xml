@@ -1,0 +1,513 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:padding="16dp"
+    android:background="@color/black"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ActivityHome">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        >
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            >
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/t1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:text="@string/lb_categoties"
+                android:gravity="center"
+                android:textColor="@color/white"
+                android:textSize="26sp"
+                android:layout_marginTop="20dp"
+                android:fontFamily="@font/alsamiqsansregular"
+                />
+
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/car1"
+                android:layout_width="330dp"
+                android:layout_height="150dp"
+                android:layout_below="@id/t1"
+                app:cardCornerRadius="20dp"
+                app:cardBackgroundColor="@color/liteorange"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="60dp"
+                >
+
+                <RelativeLayout
+                    android:layout_width="350dp"
+                    android:layout_height="150dp">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/text6"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginTop="10dp"
+                        android:fontFamily="@font/camboregular"
+                        android:text="@string/lb_biceps_workout"
+                        tools:ignore="RelativeOverlap" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/text7"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/text6"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginTop="0dp"
+                        android:text="@string/lb_bicep_curl"
+                        android:fontFamily="@font/balsamiqsansbold"
+                        android:textSize="30sp"
+
+                        />
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:id="@+id/img5"
+                        android:layout_width="400dp"
+                        android:layout_height="150dp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginEnd="19dp"
+                        android:layout_marginBottom="11dp"
+                        android:background="@drawable/backjym" />
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="80dp"
+                        android:layout_height="25dp"
+                        android:layout_below="@id/text7"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="40dp"
+                        app:cardCornerRadius="8dp">
+
+                        <RelativeLayout
+                            android:layout_width="80dp"
+                            android:layout_height="25dp">
+
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:id="@+id/img6"
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:layout_marginStart="5dp"
+                                android:layout_marginTop="2dp"
+                                android:background="@drawable/clock" />
+
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/text8"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="30dp"
+                                android:layout_marginTop="3dp"
+                                android:fontFamily="@font/camboregular"
+                                android:text="@string/lb__29_min" />
+                        </RelativeLayout>
+                    </androidx.cardview.widget.CardView>
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="85dp"
+                        android:layout_height="25dp"
+                        android:layout_below="@id/text7"
+                        android:layout_marginStart="100dp"
+                        android:layout_marginTop="40dp"
+                        app:cardCornerRadius="8dp">
+
+                        <RelativeLayout
+                            android:layout_width="100dp"
+                            android:layout_height="25dp">
+
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:id="@+id/img7"
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:layout_marginStart="5dp"
+                                android:layout_marginTop="2dp"
+                                android:background="@drawable/fire" />
+
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/text9"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="25dp"
+                                android:layout_marginTop="3dp"
+                                android:fontFamily="@font/camboregular"
+                                android:text="@string/lb__400_kcal" />
+                        </RelativeLayout>
+                    </androidx.cardview.widget.CardView>
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/card2"
+                android:layout_width="330dp"
+                android:layout_height="150dp"
+                android:layout_below="@id/car1"
+                app:cardCornerRadius="20dp"
+                app:cardBackgroundColor="@color/water"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="20dp"
+                >
+                <RelativeLayout
+                    android:layout_width="350dp"
+                    android:layout_height="150dp"
+                    >
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/t5"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/lb_stretching"
+                        android:fontFamily="@font/camboregular"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginStart="20dp"
+
+                        />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/t6"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/lb_forearm"
+                        android:layout_below="@id/t5"
+                        android:layout_marginStart="20dp"
+                        android:fontFamily="@font/balsamiqsansbold"
+                        android:layout_marginTop="10dp"
+                        android:textSize="30sp"
+                        />
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:id="@+id/ic1"
+                        android:layout_width="190dp"
+                        android:layout_height="140dp"
+                        android:layout_marginTop="2dp"
+                        android:background="@drawable/forearm"
+                        android:layout_alignParentEnd="true"
+                        />
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="80dp"
+                        android:layout_height="25dp"
+                        app:cardCornerRadius="8dp"
+                        android:layout_below="@id/t6"
+                        android:layout_marginTop="40dp"
+                        android:layout_marginStart="10dp"
+                        >
+                        <RelativeLayout
+                            android:layout_width="80dp"
+                            android:layout_height="25dp"
+                            >
+
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:id="@+id/ic2"
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:background="@drawable/clock"
+                                android:layout_marginTop="2dp"
+                                android:layout_marginStart="5dp"
+                                />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/t7"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/lb__19_min"
+                                android:fontFamily="@font/camboregular"
+                                android:layout_marginStart="30dp"
+                                android:layout_marginTop="3dp"
+                                />
+
+
+                        </RelativeLayout>
+                    </androidx.cardview.widget.CardView>
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="85dp"
+                        android:layout_height="25dp"
+                        app:cardCornerRadius="8dp"
+                        android:layout_below="@id/t6"
+                        android:layout_marginTop="40dp"
+                        android:layout_marginStart="100dp"
+                        >
+                        <RelativeLayout
+                            android:layout_width="100dp"
+                            android:layout_height="25dp"
+                            >
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:id="@+id/ic3"
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:background="@drawable/fire"
+                                android:layout_marginTop="2dp"
+                                android:layout_marginStart="5dp"
+                                />
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/t8"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/lb__100_kcal"
+                                android:layout_marginStart="25dp"
+                                android:layout_marginTop="3dp"
+                                android:fontFamily="@font/camboregular"
+                                />
+
+                        </RelativeLayout>
+                    </androidx.cardview.widget.CardView>
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/card3"
+                android:layout_width="330dp"
+                android:layout_height="150dp"
+                android:layout_below="@id/card2"
+                app:cardCornerRadius="20dp"
+                app:cardBackgroundColor="@color/poptcolor"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="20dp"
+                >
+
+                <RelativeLayout
+                    android:layout_width="350dp"
+                    android:layout_height="150dp"
+                    >
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/t9"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/lb_leg_workout"
+                        android:fontFamily="@font/camboregular"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginStart="20dp"
+
+                        tools:ignore="RelativeOverlap" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/t10"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/lb_abs"
+                        android:layout_below="@id/t9"
+                        android:layout_marginStart="20dp"
+                        android:fontFamily="@font/balsamiqsansbold"
+                        android:layout_marginTop="10dp"
+                        android:textSize="30sp"
+                        />
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:id="@+id/ic4"
+                        android:layout_width="180dp"
+                        android:layout_height="130dp"
+                        android:layout_marginTop="10dp"
+                        android:background="@drawable/absimg"
+                        android:layout_alignParentEnd="true"
+                        />
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="80dp"
+                        android:layout_height="25dp"
+                        app:cardCornerRadius="8dp"
+                        android:layout_below="@id/t10"
+                        android:layout_marginTop="40dp"
+                        android:layout_marginStart="10dp"
+                        >
+                        <RelativeLayout
+                            android:layout_width="80dp"
+                            android:layout_height="25dp"
+                            >
+
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:id="@+id/ic5"
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:background="@drawable/clock"
+                                android:layout_marginTop="2dp"
+                                android:layout_marginStart="5dp"
+                                />
+
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/t11"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/lb__29_min"
+                                android:fontFamily="@font/camboregular"
+                                android:layout_marginStart="30dp"
+                                android:layout_marginTop="3dp"
+                                />
+
+
+                        </RelativeLayout>
+                    </androidx.cardview.widget.CardView>
+
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="85dp"
+                        android:layout_height="25dp"
+                        app:cardCornerRadius="8dp"
+                        android:layout_below="@id/t10"
+                        android:layout_marginTop="40dp"
+                        android:layout_marginStart="100dp"
+                        >
+                        <RelativeLayout
+                            android:layout_width="100dp"
+                            android:layout_height="25dp"
+                            >
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:id="@+id/ic6"
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:background="@drawable/fire"
+                                android:layout_marginTop="2dp"
+                                android:layout_marginStart="5dp"
+                                />
+
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/t12"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/lb__200_kcal"
+                                android:layout_marginStart="25dp"
+                                android:layout_marginTop="5dp"
+                                android:fontFamily="@font/camboregular"
+
+                                />
+                        </RelativeLayout>
+                    </androidx.cardview.widget.CardView>
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardLag"
+                android:layout_width="330dp"
+                android:layout_height="150dp"
+                android:layout_below="@id/card3"
+                app:cardCornerRadius="20dp"
+                app:cardBackgroundColor="@color/litegray"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="20dp"
+                >
+
+                <RelativeLayout
+                    android:layout_width="350dp"
+                    android:layout_height="150dp"
+                    >
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/t13"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/LB_leg_workout"
+                        android:fontFamily="@font/camboregular"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginStart="20dp"
+                        />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/t14"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/lb_lag"
+                        android:layout_below="@id/t13"
+                        android:layout_marginStart="20dp"
+                        android:fontFamily="@font/alsamiqsansregular"
+                        android:layout_marginTop="10dp"
+                        android:textSize="30sp"
+                        />
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:id="@+id/ic9"
+                        android:layout_width="130dp"
+                        android:layout_height="150dp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginEnd="13dp"
+                        android:layout_marginBottom="0dp"
+                        android:background="@drawable/lagimg" />
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="80dp"
+                        android:layout_height="25dp"
+                        app:cardCornerRadius="8dp"
+                        android:layout_below="@id/t14"
+                        android:layout_marginTop="40dp"
+                        android:layout_marginStart="10dp"
+                        >
+                        <RelativeLayout
+                            android:layout_width="80dp"
+                            android:layout_height="25dp"
+                            >
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:id="@+id/ic8"
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:background="@drawable/clock"
+                                android:layout_marginTop="2dp"
+                                android:layout_marginStart="5dp"
+                                />
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/t15"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/lb__29_min"
+                                android:fontFamily="@font/camboregular"
+                                android:layout_marginStart="30dp"
+                                android:layout_marginTop="3dp"
+                                />
+                        </RelativeLayout>
+                    </androidx.cardview.widget.CardView>
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="85dp"
+                        android:layout_height="25dp"
+                        app:cardCornerRadius="8dp"
+                        android:layout_below="@id/t14"
+                        android:layout_marginTop="40dp"
+                        android:layout_marginStart="100dp"
+                        >
+                        <RelativeLayout
+                            android:layout_width="100dp"
+                            android:layout_height="25dp"
+                            >
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:id="@+id/ic10"
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:background="@drawable/fire"
+                                android:layout_marginTop="2dp"
+                                android:layout_marginStart="5dp"
+                                />
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/t17"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/lb__200_kcal"
+                                android:layout_marginStart="25dp"
+                                android:layout_marginTop="3dp"
+                                android:fontFamily="@font/camboregular"
+                                />
+                        </RelativeLayout>
+                    </androidx.cardview.widget.CardView>
+
+
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+
+
+        </RelativeLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</RelativeLayout>

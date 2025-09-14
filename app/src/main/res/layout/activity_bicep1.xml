@@ -1,0 +1,564 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/black"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Detail.biceps.Bicep1Activity">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@color/black"
+        >
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/btnback1"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginBottom="40dp"
+            android:background="@drawable/backarrow"
+            />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tx1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/lb_barbell_preacher_curl"
+            android:textColor="@color/white"
+            android:textSize="26sp"
+            android:fontFamily="@font/alsamiqsansregular"
+            android:layout_marginStart="50dp"
+            />
+    </LinearLayout>
+
+            <pl.droidsonroids.gif.GifImageView
+                android:layout_width="400dp"
+                android:layout_height="250dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ba1gif" />
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardbar1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="@color/white"
+                android:layout_marginTop="20dp"
+                app:cardElevation="8dp"
+                >
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    >
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tb1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:padding="6dp"
+                        android:text="@string/lb_primary"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:layout_marginStart="53dp"
+                        android:fontFamily="@font/nunito"
+                        />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tb2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:padding="6dp"
+                        android:text="@string/lb_biceps_brachii"
+                        android:layout_below="@id/tb1"
+                        android:textSize="12sp"
+                        android:layout_marginStart="40dp"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/nunito"
+                        />
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:id="@+id/imgg1"
+                        android:layout_width="160dp"
+                        android:layout_height="150dp"
+                        android:layout_below="@id/tb2"
+                        android:layout_marginStart="9dp"
+                        android:layout_marginTop="9dp"
+                        android:layout_marginEnd="9dp"
+                        android:layout_marginBottom="9dp"
+                        android:background="@drawable/ba1" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tb3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_toEndOf="@id/tb1"
+                        android:padding="6dp"
+                        android:text="@string/lb_secondary"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:layout_marginStart="110dp"
+                        android:fontFamily="@font/nunito"
+                        />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tb4"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:padding="6dp"
+                        android:layout_toEndOf="@id/tb2"
+                        android:text="@string/lb_brachioradialis"
+                        android:layout_below="@id/tb1"
+                        android:textSize="12sp"
+                        android:layout_marginStart="70dp"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/nunito"
+                        />
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:id="@+id/imgg2"
+                        android:layout_width="160dp"
+                        android:layout_height="150dp"
+                        android:layout_toEndOf="@id/imgg1"
+                        android:layout_below="@id/tb2"
+                        android:layout_margin="9dp"
+                        android:background="@drawable/ba2" />
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardbar2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                app:cardBackgroundColor="@color/white"
+                app:cardElevation="8dp"
+                app:cardCornerRadius="12dp"
+                >
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="6dp"
+                    >
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tb5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/lb_barbell_preacher_curl"
+                android:textColor="@color/black"
+                android:fontFamily="@font/forumregular"
+                android:textSize="16sp"
+                android:padding="6dp"
+                />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tb6"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/lb_body_part_biceps"
+                android:textColor="@color/black"
+                android:fontFamily="@font/forumregular"
+                android:textSize="16sp"
+                android:padding="6dp"
+                />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tb7"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/lb_description"
+                android:textColor="@color/black"
+                android:fontFamily="@font/forumregular"
+                android:textSize="18sp"
+                android:padding="6dp"
+                />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tb8"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/lb__1_place_an_ez_bar_on_the_rack_of_a_preacher_bench_and_load_with_appropriate_weight"
+                android:textColor="@color/black"
+                android:fontFamily="@font/forumregular"
+                android:textSize="18sp"
+                android:padding="6dp"
+                />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tb9"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/lb__2_adjust_height_of_seating_and_bench_until_the_bench_reaches_a_comfortable_position_under_across_the_chest_and_under_the_armpits_while_allowing_full_flexion_and_extension_of_the_upper_arms_and_forearms"
+                android:textColor="@color/black"
+                android:fontFamily="@font/forumregular"
+                android:textSize="18sp"
+                android:padding="6dp"
+                />
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tb10"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/lb__3_grasp_bar_with_both_hands_and_contract_biceps_to_bring_the_bar_towards_the_face"
+                android:textColor="@color/black"
+                android:fontFamily="@font/forumregular"
+                android:textSize="18sp"
+                android:padding="6dp"
+                />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tb11"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/lb__4_once_at_full_contraction_with_a_controlled_motion_reverse_the_bar_s_direction_and_back_until_the_biceps_are_extended_to_complete_the_repetition"
+                android:textColor="@color/black"
+                android:fontFamily="@font/forumregular"
+                android:textSize="18sp"
+                android:padding="6dp"
+                />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardbar3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="8dp"
+                app:cardBackgroundColor="@color/white"
+                android:layout_marginTop="20dp"
+                >
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="8dp"
+                    >
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tb12"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/lb_notes"
+                        android:textSize="18sp"
+                        android:textColor="@color/black"
+                        />
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tb13"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/tb12"
+                        android:text="@string/lb_sets_and_reps"
+                        android:textSize="18sp"
+                        android:textColor="@color/black"
+                        android:layout_marginTop="10dp"
+                        />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tb14"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/lb__12_10_8_6"
+                        android:layout_toEndOf="@id/tb13"
+                        android:layout_below="@id/tb12"
+                        android:layout_marginStart="10dp"
+                        android:textSize="18sp"
+                        android:textColor="@color/black"
+                        android:layout_marginTop="10dp"
+                        />
+
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tb22"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                         android:layout_below="@id/tb13"
+                        android:text="@string/lb_time"
+                        android:textSize="18sp"
+                        android:textColor="@color/black"
+                        android:layout_marginTop="10dp"
+                        />
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tb23"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                         android:layout_below="@id/tb13"
+                        android:layout_toEndOf="@id/tb13"
+                        android:text="@string/lb__15_min"
+                        android:textSize="18sp"
+                        android:textColor="@color/black"
+                        android:layout_marginTop="10dp"
+                        />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tb15"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/tb22"
+                        android:text="@string/lb_weigth"
+                        android:textSize="18sp"
+                        android:textColor="@color/black"
+                        android:layout_marginTop="10dp"
+                        />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tb16"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/lb__5kg_lbs"
+                        android:layout_toEndOf="@id/tb13"
+                        android:layout_below="@id/tb22"
+                        android:layout_marginStart="10dp"
+                        android:textSize="18sp"
+                        android:textColor="@color/black"
+                        android:layout_marginTop="10dp"
+                        />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tb17"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/tb15"
+                        android:text="@string/lb_comment"
+                        android:textSize="18sp"
+                        android:textColor="@color/black"
+                        android:layout_marginTop="10dp"
+                        />
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tb18"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/lb_remarks"
+                        android:layout_toEndOf="@id/tb13"
+                        android:layout_below="@id/tb16"
+                        android:layout_marginStart="10dp"
+                        android:textSize="18sp"
+                        android:textColor="@color/black"
+                        android:layout_marginTop="10dp"
+                        />
+
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.appcompat.widget.LinearLayoutCompat>
